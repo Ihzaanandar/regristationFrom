@@ -25,21 +25,37 @@ Aplikasi ini dibuat untuk memahami konsep dasar interaksi antar aktivitas menggu
 
 ## 📂 Struktur Proyek
 app/
+
 ├─ java/
+
 │ └─ com.example.registrationform/
+
 │ ├─ MainActivity.kt
+
 │ ├─ ResultActivity.kt
+
 │ └─ ...
+
 │
+
 ├─ res/
+
 │ ├─ layout/
+
 │ │ ├─ activity_main.xml
+
 │ │ └─ activity_result.xml
+
 │ ├─ drawable/
+
 │ ├─ values/
+
 │ └─ ...
+
 │
+
 └─ AndroidManifest.xml
+
 
 ---
 
